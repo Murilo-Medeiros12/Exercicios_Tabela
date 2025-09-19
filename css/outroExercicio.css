@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table{
+    border-collapse: collapse;
+}
+th,td{
+    padding: 10px;
+    border: 1px black solid;
+}
+.azul1{
+    background-color: blue;
+    color: white;
+}
+.azul2{
+    background-color: rgb(60, 1, 255);
+    color: white;
+}
+.azul3{
+    background-color: rgb(58, 23, 173);
+    color: rgb(255, 255, 255);
+}
+.azul4{
+   background-color: rgb(60, 1, 255);
+   color:white;
+}
+.azul5{
+    background-color: blue;
+    color:white;
+}
+.azul6{
+    background-color: rgb(60, 23, 173);
+    color:white;
+}
+button{
+    cursor: pointer;
+}
+button:hover{
+    background-color: coral;
+}
+
+button:focus{
+    background-color: black;
+}
